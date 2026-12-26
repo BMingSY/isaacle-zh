@@ -178,6 +178,7 @@
   const observer=new MutationObserver(changes=>update(changes));
   function update(changes){
     observer.disconnect();
+    if(!globalThis.document?.body)return;
     try{
       const enabled=options.mode!=="off";
       document.documentElement.toggleAttribute("data-izh",enabled);

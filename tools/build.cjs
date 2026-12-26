@@ -41,7 +41,7 @@ for(const r of wiki){
       item.quality=r[19]??r[10];
       item.kind=r[16]?"主动":tags.includes("monstermanual")||tags.includes("uniquefamiliar")?"跟班":"被动";
       item.pools=[...(pools[id]||[])];
-      item.sets=Object.entries({mom:"妈妈",guppy:"嗝屁猫",mushroom:"蘑菇",bob:"鲍勃",fly:"苍蝇",baby:"宝宝",needle:"针剂",angel:"天使",devil:"恶魔",book:"书本",poop:"便便",spider:"蜘蛛"}).filter(([tag])=>tags.includes(tag)).map(x=>x[1]);
+      item.sets=Object.entries({mom:"妈妈",guppy:"嗝屁猫",mushroom:"蘑菇",bob:"鲍勃",fly:"苍蝇",baby:"宝宝",syringe:"针剂",angel:"天使",devil:"恶魔",book:"书本",poop:"便便",spider:"蜘蛛"}).filter(([tag])=>tags.includes(tag)).map(x=>x[1]);
     }
   }else item.englishQuote=englishQuote;
   rows.push(item);
