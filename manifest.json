@@ -4,11 +4,13 @@
   "version": "1.0.0",
   "description": "使用灰机 Wiki 词库，提供中文、别称、拼音、首字母和编号搜索。",
   "permissions": ["storage"],
-  "action": {"default_title":"汉化设置","default_popup":"popup.html"},
-  "content_scripts": [{
-    "matches":["https://isaacle.net/*","https://www.isaacle.net/*"],
-    "js":["catalog.js","search.js","words.js","content.js"],
-    "css":["content.css"],
-    "run_at":"document_idle"
-  }]
+  "action": { "default_title": "汉化设置", "default_popup": "popup.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://isaacle.net/*", "https://www.isaacle.net/*"],
+      "js": ["catalog.js", "search.js", "words.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
 }

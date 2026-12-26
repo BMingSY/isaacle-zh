@@ -1,11 +1,59 @@
-html[data-izh] body{font-family:"Microsoft YaHei UI","Noto Sans SC",system-ui,sans-serif;line-height:1.4}
-[data-izh] .izh-native{position:absolute!important;width:1px!important;height:1px!important;clip-path:inset(100%)!important;pointer-events:none;padding:0!important}
-[data-izh] .izh-input{font-size:16px!important;min-width:0!important}
-[data-izh] .izh-results{display:flex;flex-direction:column;text-align:left;max-height:min(42vh,360px);z-index:80}
-[data-izh] .izh-results>div{flex:none;padding:5px 9px}
-[data-izh] .izh-results>div.izh-focus{background:#ffdaa0;box-shadow:inset 4px 0 #8c3926}
-[data-izh] .izh-results .izh-word{white-space:pre-line;line-height:1.35;font-size:15px}
-[data-izh] .izh-results [hidden]{display:none!important}
-[data-izh] .izh-nothing{padding:9px;background:tan;border:2px solid #271710;border-radius:4px;font-size:14px}
-[data-izh] [data-izh-key]{overflow-wrap:anywhere;line-height:1.22}
-[data-izh] a[data-izh-caption]::after{content:attr(data-izh-caption);display:block;text-align:center;font-weight:700;font-size:15px;color:#ffdfac;text-shadow:0 1px 3px black}
+html[data-izh] body {
+  font-family: "Microsoft YaHei UI", "Noto Sans SC", system-ui, sans-serif;
+  line-height: 1.4;
+}
+[data-izh] .izh-native {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  clip-path: inset(100%) !important;
+  pointer-events: none;
+  padding: 0 !important;
+}
+[data-izh] .izh-input {
+  font-size: 16px !important;
+  min-width: 0 !important;
+}
+[data-izh] .izh-results {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-height: min(42vh, 360px);
+  z-index: 80;
+}
+[data-izh] .izh-results > div {
+  flex: none;
+  padding: 5px 9px;
+}
+[data-izh] .izh-results > div.izh-focus {
+  background: #ffdaa0;
+  box-shadow: inset 4px 0 #8c3926;
+}
+[data-izh] .izh-results .izh-word {
+  white-space: pre-line;
+  line-height: 1.35;
+  font-size: 15px;
+}
+[data-izh] .izh-results [hidden] {
+  display: none !important;
+}
+[data-izh] .izh-nothing {
+  padding: 9px;
+  background: tan;
+  border: 2px solid #271710;
+  border-radius: 4px;
+  font-size: 14px;
+}
+[data-izh] [data-izh-key] {
+  overflow-wrap: anywhere;
+  line-height: 1.22;
+}
+[data-izh] a[data-izh-caption]::after {
+  content: attr(data-izh-caption);
+  display: block;
+  text-align: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: #ffdfac;
+  text-shadow: 0 1px 3px black;
+}
